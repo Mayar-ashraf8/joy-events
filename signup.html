@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<link rel="stylesheet" href="style.css">
+
+</html>
+
+<head>
+    <meta charset="UTF-8">
+    <!--عنوان الصفحة في علامة التبويب-->
+    <title> Sign Up </title>
+</head>
+
+<body>
+    <header>
+        <h2>Sign Up</h2>
+    </header>
+    <main>
+        <!-- قسم تسجيل الدخول -->
+        <section id="signup">
+            <h2>Sign Up</h2>
+            <p>Sign Up to receive our latest updates and Offers</p><br>
+            <form action="homepage.html">
+                <!--<p>Sign Up to receive our latest updates and Offers</p><br>-->
+                <label> Full Name:</label>
+                <input type="text" name="name" required placeholder="Enter your name"><br>
+                <label> Email:</label>
+                <input type="email" id="ema" required placeholder="Enter your Email"><br>
+                <label> Password:</label>
+                <input type="password" name="pass" required placeholder="Enter your password"><br>
+                <p>Gender:
+                    <input type="radio" name="gender" value="Female" required>Female
+                    <input type="radio" name="gender" value="Male" required>Male <br>
+                </p>
+                <input type="checkbox" name="tercon" value="tercon" required>I agree Terms and Conditions<br>
+                <input type="submit" value="submit" onclick="emailform()">
+
+            </form>
+        </section>
+    </main>
+    <script src="script2.js"></script>
+    <footer>
+        <p>Adress:Gaza | Phone number:0523666979 | Email:Joyevents@gmail.com </p>
+        <p>Follow us on: <a href="#" title="go to instgram">instgram</a>
+            <a href="#" title="go to facebook">facebook</a>
+        </p>
+        <p>&copy;Joyevents2025 </p>
+        <a href="#">Privacy Policy</a>
+    </footer>
+</body>
+
+</html>
